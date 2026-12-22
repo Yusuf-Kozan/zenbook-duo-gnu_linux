@@ -1,5 +1,7 @@
 #!/bin/bash
 
+source /etc/os-release
+
 INSTALL_LOCATION=/usr/local/bin/duo
 
 DEV_MODE=false
@@ -16,12 +18,32 @@ fi
 if [ "${DEV_MODE}" = false ]; then
     read -p "What would you like to use for the default keyboard backlight brightness [0-3]? " DEFAULT_BRIGHTNESS
     read -p "What would you like to use for monitor scale (1 = 100%, 1.5 = 150%, 2=200%) [1-2]? " DEFAULT_SCALE
-    sudo apt install -y \
-        inotify-tools \
-        usbutils \
-        mutter-common-bin \
-        iio-sensor-proxy \
-        python3-usb
+
+    echo "Installing on $PRETTY_NAME"
+
+    if [ $ID = 'debian' -o $ID_LIKE = 'debian'];
+    then
+
+        sudo apt install -y \
+            inotify-tools \
+            usbutils \
+            mutter-common-bin \
+            iio-sensor-proxy \
+            python3-usb
+
+    elif [$ID = 'fedora'];
+    then
+
+        sudo dnf install -y \
+            inotify-tools \
+            usbutils \
+            mutter-common-bin \
+            iio-sensor-proxy \
+            python3-pip
+        sudo pip install pyusb
+
+    fi
+    
     sudo mkdir -p /usr/local/bin
     sudo cp ./duo.sh ${INSTALL_LOCATION}
     sudo chmod a+x ${INSTALL_LOCATION}
