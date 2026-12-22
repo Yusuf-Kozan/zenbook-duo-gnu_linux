@@ -1,22 +1,25 @@
-# Linux for the ASUS Zenbook Duo
+# GNU/Linux support for ASUS Zenbook Duo
 
 A script to manage features on the Zenbook Duo.
 
+This project is a fork of [Ben Curtis](https://github.com/Fmstrat)'s
+[zenbook-duo-linux](https://github.com/Fmstrat/zenbook-duo-linux) project.
+
 ## Functionality Status
 
-| Feature | Working | Not Working |
+| Feature | Ubuntu 25.10 | Fedora 42 |
 |---------|:-------:|:-----------:|
-| Toggle bottom screen on when keyboard removed | ✅ | |
-| Toggle bottom screen off when keyboard placed on | ✅ | |
-| Toggle bluetooth on when keyboard removed | ✅ | |
-| Toggle bluetooth off when keyboard placed on (if bluetooth was off when removed) | ✅ | |
-| Screen brightness sync | ✅ | |
-| Reset Airplane mode when keyboard removed/placed (handles issue where Ubuntu toggles it on/off) | ✅ | |
-| Keyboard backlight set on boot and/or keyboard placed | ✅ | |
-| Checks for correct state on boot/resume (from suspend and hibernate)| ✅ | |
-| Auto rotation | ✅ | |
-| Keyboard backlight when keyboard off | | ❌ |
-| Keyboard function keys (some work in BT mode) | | ❌ |
+| Toggle bottom screen on when keyboard removed | ✅ | ✅ |
+| Toggle bottom screen off when keyboard placed on | ✅ | ✅ |
+| Toggle bluetooth on when keyboard removed | ✅ | ✅ |
+| Toggle bluetooth off when keyboard placed on (if bluetooth was off when removed) | ✅ | ❌ |
+| Screen brightness sync | ✅ | ✅ |
+| Reset Airplane mode when keyboard removed/placed (handles issue where Ubuntu toggles it on/off) | ✅ | ✅ |
+| Keyboard backlight set on boot and/or keyboard placed | ✅ | ❌ |
+| Checks for correct state on boot/resume (from suspend and hibernate)| ✅ | ✅ |
+| Auto rotation | ✅ | ✅ |
+| Keyboard backlight when keyboard off | ❌ | ❌ |
+| Keyboard function keys (some work in BT mode) | ❌ | ❌ |
 
 ## Tested on
 
@@ -26,9 +29,15 @@ The following models and operating systems have been validated by users
     - 2025 Zenbook Duo (UX8406CA)
 
 - **Distros**
-    - Ubunutu 25.10
+    - Ubuntu 25.10
+    - Fedora 42
 
-While I typicaly recommend Debian installs, and many items worked out of the box with `debian-backports`, Ubuntu 25.10 has so far proven to be the best option for compatibility of newer hardware, such as the Bluetooth module. Once Backports incorporates kernel 6.14, I may personally redo testing in Debian Bookworm.
+> **Original author's note:**  
+> While I typicaly recommend Debian installs, and many items worked out of the
+> box with `debian-backports`, Ubuntu 25.10 has so far proven to be the best
+> option for compatibility of newer hardware, such as the Bluetooth module.
+> Once Backports incorporates kernel 6.14, I may personally redo testing in
+> Debian Bookworm.
 
 ## Install
 
