@@ -1,6 +1,9 @@
-# GNU/Linux for the ASUS Zenbook Duo
+# GNU/Linux support for ASUS Zenbook Duo
 
 A script to manage features on the Zenbook Duo.
+
+This project is a fork of [Ben Curtis](https://github.com/Fmstrat)'s
+[zenbook-duo-linux](https://github.com/Fmstrat/zenbook-duo-linux) project.
 
 ## Functionality Status
 
@@ -29,7 +32,12 @@ The following models and operating systems have been validated by users
     - Ubuntu 25.10
     - Fedora 42
 
-While I typicaly recommend Debian installs, and many items worked out of the box with `debian-backports`, Ubuntu 25.10 has so far proven to be the best option for compatibility of newer hardware, such as the Bluetooth module. Once Backports incorporates kernel 6.14, I may personally redo testing in Debian Bookworm.
+> **Original author's note:**  
+> While I typicaly recommend Debian installs, and many items worked out of the
+> box with `debian-backports`, Ubuntu 25.10 has so far proven to be the best
+> option for compatibility of newer hardware, such as the Bluetooth module.
+> Once Backports incorporates kernel 6.14, I may personally redo testing in
+> Debian Bookworm.
 
 ## Install
 
